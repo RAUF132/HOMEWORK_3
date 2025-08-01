@@ -30,13 +30,13 @@
         android:rowCount="5"
         android:layout_marginTop="16dp">
 
-        <!-- Верхний ряд -->
+
         <Button android:id="@+id/btnClear" android:text="AC" style="@style/GrayButton"/>
         <Button android:id="@+id/btnSign" android:text="+/-" style="@style/GrayButton"/>
         <Button android:id="@+id/btnPercent" android:text="%" style="@style/GrayButton"/>
         <Button android:id="@+id/btnDivide" android:text="÷" style="@style/OrangeButton"/>
 
-        <!-- Цифры -->
+
         <Button android:id="@+id/btn7" android:text="7" style="@style/DarkButton"/>
         <Button android:id="@+id/btn8" android:text="8" style="@style/DarkButton"/>
         <Button android:id="@+id/btn9" android:text="9" style="@style/DarkButton"/>
@@ -52,7 +52,7 @@
         <Button android:id="@+id/btn3" android:text="3" style="@style/DarkButton"/>
         <Button android:id="@+id/btnPlus" android:text="+" style="@style/OrangeButton"/>
 
-        <!-- Нижний ряд -->
+
         <Button android:id="@+id/btn0"
             android:text="0"
             style="@style/DarkButton"
